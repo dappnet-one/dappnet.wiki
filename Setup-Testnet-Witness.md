@@ -28,7 +28,7 @@ Step 3: Build dappnet
 ```
 mkdir build && cd build/
 cmake -DENABLE_COVERAGE_TESTING=ON -DBUILD_DPN_TESTNET=ON -DLOW_MEMORY_NODE=OFF -DCLEAR_VOTES=ON -DSKIP_BY_TX_ID=ON -DCHAINBASE_CHECK_LOCKING=OFF ..
-make -j$(nproc) steemd cli_wallet
+make -j$(nproc) dpnd cli_wallet
 make -j$(nproc) chain_test # optional for tests
 ```
 
