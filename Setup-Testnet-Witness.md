@@ -60,6 +60,9 @@ witness = "initminer"
 # WIF PRIVATE KEY to be used by one or more witnesses or miners
 private-key = your key
 
+# The local IP address and port to listen for incoming connections.
+p2p-endpoint = 0.0.0.0:3333
+
 # Enable block production, even if the chain is stale.
 enable-stale-production = 0
 
@@ -67,10 +70,10 @@ enable-stale-production = 0
 required-participation = 0
 
 # Local http endpoint for webserver requests.
-webserver-http-endpoint = 127.0.0.1:8090
+webserver-http-endpoint = 0.0.0.0:8090
 
 # Local websocket endpoint for webserver requests.
-webserver-ws-endpoint =127.0.0.1:8091
+webserver-ws-endpoint = 0.0.0.0:8091
 ```
 
 ### Step 5: Start dpnd
